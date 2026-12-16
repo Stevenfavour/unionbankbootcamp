@@ -26,10 +26,10 @@ type Trainee = {
 };
 
 const TRAINEES: Trainee[] = [
-  { id: 1, name: "Wahab Abdulmalik Ayomide", track: "Machine Learning", done: 5, att: 100, last: "Built a Fraud Detection Model for Union Bank ", when: "Today" },
-  { id: 2, name: "Popoola Favour Taiwo", track: "DevOps", done: 6, att: 100, last: "Led Union Bank's Site Reliability Engineering Team", when: "Today" },
-  { id: 3, name: "Rabiu Ozigis", track: "SQL", done: 4, att: 88, last: "Created Company's Database", when: "Yesterday" },
-  { id: 4, name: "Omowunmi Bolaji Hazeeb", track: "Networking", done: 3, att: 92, last: "Completed Network Integration For Union Bank", when: "2 days ago" },
+  { id: 1, name: "Wahab Abdulmalik Ayomide", track: "Machine Learning", done: 7, att: 100, last: "Built a Fraud Detection Model for Union Bank ", when: "Today" },
+  { id: 2, name: "Popoola Favour Taiwo", track: "DevOps", done: 7, att: 100, last: "Led Union Bank's Site Reliability Engineering Team", when: "Today" },
+  { id: 3, name: "Rabiu Ozigis", track: "SQL", done: 7, att: 88, last: "Created Company's Database", when: "Yesterday" },
+  { id: 4, name: "Omowunmi Bolaji Hazeeb", track: "Networking", done: 7, att: 92, last: "Completed Network Integration For Union Bank", when: "2 days ago" },
 
 ];
 // -----------------------------------------
